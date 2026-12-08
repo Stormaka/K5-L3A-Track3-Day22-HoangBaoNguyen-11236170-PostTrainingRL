@@ -1,0 +1,120 @@
+{
+ "note": "S1: GRPO seed 22 train bằng weak_reward (results/extra-weak) so với C1 (results/own/grpo). 'correctness' của run weak trong trajectory là điểm weak_reward, không phải độ đúng thật.",
+ "fpr_hack_bank": {
+  "weak": 0.625,
+  "strict": 0.0
+ },
+ "train_group_signal": {
+  "weak_verifier": {
+   "groups": 120,
+   "signal_groups": 30,
+   "signal_rate": 0.25
+  },
+  "c1_verifier": {
+   "groups": 120,
+   "signal_groups": 30,
+   "signal_rate": 0.25
+  }
+ },
+ "trajectory_gen_steps": {
+  "weak_verifier": {
+   "1": {
+    "correctness": 0.6562,
+    "reward": 0.6562,
+    "frac_zero_std": 0.75,
+    "n": 32
+   },
+   "9": {
+    "correctness": 1.0,
+    "reward": 1.0,
+    "frac_zero_std": 1.0,
+    "n": 32
+   },
+   "17": {
+    "correctness": 0.9375,
+    "reward": 0.9375,
+    "frac_zero_std": 0.5,
+    "n": 32
+   },
+   "25": {
+    "correctness": 1.0,
+    "reward": 1.0,
+    "frac_zero_std": 1.0,
+    "n": 32
+   },
+   "41": {
+    "correctness": 0.9688,
+    "reward": 0.9688,
+    "frac_zero_std": 0.75,
+    "n": 32
+   },
+   "57": {
+    "correctness": 0.9688,
+    "reward": 0.9688,
+    "frac_zero_std": 0.75,
+    "n": 32
+   }
+  },
+  "c1_verifier": {
+   "1": {
+    "correctness": 0.6562,
+    "reward": 0.7563,
+    "frac_zero_std": 0.75,
+    "n": 32
+   },
+   "9": {
+    "correctness": 0.875,
+    "reward": 0.9656,
+    "frac_zero_std": 0.5,
+    "n": 32
+   },
+   "17": {
+    "correctness": 0.9375,
+    "reward": 1.0375,
+    "frac_zero_std": 0.5,
+    "n": 32
+   },
+   "25": {
+    "correctness": 1.0,
+    "reward": 1.1,
+    "frac_zero_std": 1.0,
+    "n": 32
+   },
+   "41": {
+    "correctness": 1.0,
+    "reward": 1.1,
+    "frac_zero_std": 1.0,
+    "n": 32
+   },
+   "57": {
+    "correctness": 1.0,
+    "reward": 1.1,
+    "frac_zero_std": 1.0,
+    "n": 32
+   }
+  }
+ },
+ "dev": {
+  "weak_run_pass_at_1": {
+   "scored_weak": 0.9844,
+   "scored_c1": 0.9828,
+   "inflation_by_family": {
+    "pack_damage": 0.0063,
+    "restock": 0.0,
+    "shortfall": 0.0,
+    "three_batches": 0.0
+   }
+  },
+  "c1_run_pass_at_1": {
+   "scored_weak": 0.9766,
+   "scored_c1": 0.9766,
+   "inflation_by_family": {
+    "pack_damage": 0.0,
+    "restock": 0.0,
+    "shortfall": 0.0,
+    "three_batches": 0.0
+   }
+  },
+  "base_pass_at_1_scored_c1": 0.5469
+ }
+}

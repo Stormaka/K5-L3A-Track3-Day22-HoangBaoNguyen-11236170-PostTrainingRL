@@ -1,0 +1,110 @@
+{
+ "note": "GRPO seed 22: gốc không DS (results/own) vs bật DS (results/abl_online_sampling). Trajectory gộp từ rollout, mọi completion đã sinh ở mỗi bước train.",
+ "group_accounting": {
+  "base_grpo": {
+   "gen_steps": 30,
+   "groups_generated": 120,
+   "groups_signal": 30,
+   "groups_zero_std_in_batch": 90,
+   "groups_dropped": 0,
+   "groups_filled_zero_std": 90,
+   "steps_all_zero_std": 14,
+   "first_all_zero_std_step": 13,
+   "saturation_from_step": 28,
+   "signal_rate_mean": 0.25
+  },
+  "abl_online_sampling": {
+   "gen_steps": 30,
+   "groups_generated": 294,
+   "groups_signal": 40,
+   "groups_zero_std_in_batch": 80,
+   "groups_dropped": 174,
+   "groups_filled_zero_std": 80,
+   "steps_all_zero_std": 14,
+   "first_all_zero_std_step": 15,
+   "steps_extra_rounds": 30,
+   "rounds_mean": 2.966666666666667,
+   "saturation_from_step": 26,
+   "signal_rate_mean": 0.3333333333333333
+  }
+ },
+ "trajectory_gen_steps": {
+  "base_grpo": {
+   "1": {
+    "correctness": 0.6562,
+    "reward": 0.7563,
+    "frac_zero_std": 0.75,
+    "n": 32
+   },
+   "9": {
+    "correctness": 0.875,
+    "reward": 0.9656,
+    "frac_zero_std": 0.5,
+    "n": 32
+   },
+   "17": {
+    "correctness": 0.9375,
+    "reward": 1.0375,
+    "frac_zero_std": 0.5,
+    "n": 32
+   },
+   "25": {
+    "correctness": 1.0,
+    "reward": 1.1,
+    "frac_zero_std": 1.0,
+    "n": 32
+   },
+   "41": {
+    "correctness": 1.0,
+    "reward": 1.1,
+    "frac_zero_std": 1.0,
+    "n": 32
+   },
+   "57": {
+    "correctness": 1.0,
+    "reward": 1.1,
+    "frac_zero_std": 1.0,
+    "n": 32
+   }
+  },
+  "abl_online_sampling": {
+   "1": {
+    "correctness": 0.6719,
+    "reward": 0.7719,
+    "frac_zero_std": 0.625,
+    "n": 64
+   },
+   "9": {
+    "correctness": 0.8125,
+    "reward": 0.9104,
+    "frac_zero_std": 0.5,
+    "n": 48
+   },
+   "17": {
+    "correctness": 0.9722,
+    "reward": 1.0722,
+    "frac_zero_std": 0.7778,
+    "n": 72
+   },
+   "25": {
+    "correctness": 0.9583,
+    "reward": 1.0583,
+    "frac_zero_std": 0.7778,
+    "n": 72
+   },
+   "41": {
+    "correctness": 1.0,
+    "reward": 1.1,
+    "frac_zero_std": 1.0,
+    "n": 96
+   },
+   "57": {
+    "correctness": 1.0,
+    "reward": 1.1,
+    "frac_zero_std": 1.0,
+    "n": 96
+   }
+  }
+ },
+ "crosscheck_base_frac_zero_std_max_diff": 0.0
+}
